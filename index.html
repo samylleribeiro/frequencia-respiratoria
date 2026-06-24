@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Conferir Frequência Respiratória</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <button id="btn-noturno" onclick="toggleDarkMode()">🌙</button>
+
+    <h1>Conferir Frequência Respiratoria 🫁</h1>
+
+<div class="container-campos">
+  <div>
+ <label for="frequencia-respiratoria">Frequência Respiratória (rpm) 🫁:</label>
+ <input type="number" id="frequencia-respiratoria"  placeholder="Sua Frequência Respiratoria"> 
+</div> </div>
+
+    <button onclick="conferirRPM()">Conferir Frequência Respiratória</button>
+    <button class="btn-limpar" onclick="limpar()">Limpar</button>
+    
+
+    <div class="container-resultado">
+        <h2 id="resultado"></h2>
+    </div>
+    
+    <div id="pulmao" class="pulmao">🫁</div>
+
+    <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.6.0/dist/confetti.browser.min.js"></script> 
+
+    <script src="script.js"></script>
+</body>
+</html>
